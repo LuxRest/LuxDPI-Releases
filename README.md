@@ -72,9 +72,17 @@
 > - **zapret:** `service.bat` → *Remove Services* seç, ardından klasörü sil.
 > - **Otomatik Algılama:** Unutsan bile LuxDPI çakışan hizmetleri ve eski `hosts` satırlarını otomatik tespit eder; tek tıkla durdurup temizler.
 
+### ⚡ Hızlı Kurulum (SmartScreen Uyarısı Olmadan)
+
+Windows Başlat menüsünden **PowerShell** açıp aşağıdaki tek satırı yapıştırarak `LuxDPI-Setup.exe` kurulumunu SmartScreen uyarısı olmadan doğrudan başlatabilirsin:
+
+```powershell
+iwr "https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe" -OutFile "$env:TEMP\LuxDPI-Setup.exe"; Start-Process "$env:TEMP\LuxDPI-Setup.exe"
+```
+
 ### Adım Adım Kurulum
 
-1. **[LuxDPI-Setup.exe](https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe)** dosyasını indir ve yönetici olarak çalıştır.
+1. Yukarıdaki PowerShell komutuyla başlat veya **[LuxDPI-Setup.exe](https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe)** dosyasını indirip çalıştır *(tarayıcıdan indirildiğinde Windows SmartScreen çıkarsa **Ek bilgi → Yine de çalıştır** diyebilirsin)*.
 2. Açılış ekranının ardından açmak istediğin servisleri seç (varsayılan olarak **Discord** ve **Discord Rich Presence** seçili gelir).
 3. **`Kurulumu Başlat`** butonuna bas; yükleyici `LuxDPI.exe` dosyasını `Program Files\LuxDPI` altına kopyalar, `LuxDPI` Windows Hizmetini kaydeder ve korumayı otomatik başlatır.
 4. Kurulum tamamlandığında masaüstü kısayolundan veya sistem tepsisinden **Solem LuxDPI** arayüzüne dilediğin zaman ulaşabilirsin (`Ctrl+Shift+L`).
