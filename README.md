@@ -1,282 +1,158 @@
-<p align="center">
-  <img src="assets/solem-banner.jpg" alt="Solem LuxDPI v1.6.0" width="100%">
-</p>
+<div align="center">
+  <img src="assets/solem-banner.jpg" alt="Solem LuxDPI v1.6.0" width="100%" />
 
-<h1 align="center">Solem LuxDPI</h1>
+  <br/><br/>
 
-<p align="center">
-  <strong>Windows için sürücüsüz, yerel ve yüksek performanslı SNI/DPI atlatma istemcisi</strong>
-</p>
+  <h1>Solem LuxDPI · By LuxRest</h1>
+  <p><strong>Windows 10 &amp; 11 için sürücüsüz, yerel TLS/SNI parçalama ve bağlantı yönetim merkezi</strong></p>
 
-<p align="center">
-  <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest"><img src="https://img.shields.io/badge/v1.6.0-Solem%20LuxDPI-EC4899?style=for-the-badge" alt="v1.6.0"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/S%C3%BCr%C3%BCc%C3%BC-Yok-10B981?style=for-the-badge" alt="Sürücü Yok">
-  <img src="https://img.shields.io/badge/Windows%20Hizmeti-LuxDPI-9333EA?style=for-the-badge" alt="Windows Hizmeti">
-</p>
+  <p>
+    <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest">
+      <img src="https://img.shields.io/badge/Sürüm-v1.6.0-EC4899?style=for-the-badge" alt="Sürüm v1.6.0" />
+    </a>
+    <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11" />
+    <img src="https://img.shields.io/badge/Çekirdek%20Sürücüsü-Gerekmez-10B981?style=for-the-badge" alt="Sürücü Yok" />
+    <img src="https://img.shields.io/badge/Hizmet-LuxDPI%20Service-9333EA?style=for-the-badge" alt="LuxDPI Service" />
+  </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Discord-%E2%9C%93-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord">
-  <img src="https://img.shields.io/badge/Roblox-%E2%9C%93-E2231A?style=flat-square&logo=roblox&logoColor=white" alt="Roblox">
-  <img src="https://img.shields.io/badge/Wattpad-%E2%9C%93-FF500A?style=flat-square&logo=wattpad&logoColor=white" alt="Wattpad">
-  <img src="https://img.shields.io/badge/Pastebin%20%26%20Imgur-%E2%9C%93-1BB76E?style=flat-square" alt="Pastebin & Imgur">
-  <img src="https://img.shields.io/badge/Kick-%E2%9C%93-53FC18?style=flat-square&logo=kick&logoColor=black" alt="Kick">
-  <img src="https://img.shields.io/badge/Reddit-%E2%9C%93-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit">
-  <img src="https://img.shields.io/badge/Ek%C5%9Fi%20S%C3%B6zl%C3%BCk-%E2%9C%93-81C14B?style=flat-square" alt="Ekşi Sözlük">
-  <img src="https://img.shields.io/badge/Wikipedia-%E2%9C%93-334155?style=flat-square&logo=wikipedia&logoColor=white" alt="Wikipedia">
-  <img src="https://img.shields.io/badge/Gofile%20%26%20Bitly-%E2%9C%93-EC4899?style=flat-square" alt="Gofile & Bitly">
-  <img src="https://img.shields.io/badge/%C3%96zel%20Siteler-%E2%9C%93-9333EA?style=flat-square" alt="Özel Siteler">
-</p>
+  <p>
+    <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe">
+      <img src="https://img.shields.io/badge/⬇%20İNDİR-LuxDPI--Setup.exe%20(v1.6.0)-EC4899?style=for-the-badge" alt="İndir" height="44" />
+    </a>
+    &nbsp;
+    <a href="https://mertcangozutok.com/luxdpi">
+      <img src="https://img.shields.io/badge/🌐%20WEB%20PORTAL-mertcangozutok.com%2Fluxdpi-111827?style=for-the-badge" alt="Web Portal" height="44" />
+    </a>
+  </p>
 
-<p align="center">
-  <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%C4%B0ND%C4%B0R-LuxDPI--Setup.exe%20(v1.6.0)-EC4899?style=for-the-badge" alt="İndir" height="42">
-  </a>
-</p>
-
-<p align="center">
-  <a href="#-kurulum">Kurulum</a> •
-  <a href="#-arayüz-ve-özellikler">Arayüz</a> •
-  <a href="#-nasıl-çalışıyor">Nasıl Çalışır?</a> •
-  <a href="#performans">Performans</a> •
-  <a href="#guvenlik">Güvenlik</a> •
-  <a href="#-sorun-giderme">Sorun Giderme</a> •
-  <a href="#-sık-sorulan-sorular">SSS</a>
-</p>
+  <p>
+    <a href="#-hızlı-kurulum">Kurulum</a> •
+    <a href="#-kontrol-merkezi">Kontrol Merkezi</a> •
+    <a href="#-servis-matrisi">Servis Matrisi</a> •
+    <a href="#-mimari-ve-motor">Mimari</a> •
+    <a href="#-performans-ve-doğrulama">Performans</a> •
+    <a href="#-sss-ve-çözümler">SSS</a>
+  </p>
+</div>
 
 ---
 
-**Solem LuxDPI**, yalnızca seçtiğin servislerin bağlantılarını yerel TLS SNI parçalama motoruyla işleyen bağımsız bir Windows uygulaması ve sistem hizmetidir. Tüm sistem trafiğini tünellemez, çekirdek (kernel) sürücüsü kurmaz, oyun pingini artırmaz ve diğer sitelere dokunmaz.
+## ⚡ Hızlı Kurulum
 
-## ✨ Öne Çıkanlar
-
-| Modül | Açıklama |
-|---|---|
-| 🎮 **9 Hazır Servis + Özel Siteler** | Discord, Roblox, Wattpad, Pastebin & Imgur, Kick, Reddit, Ekşi Sözlük, Wikipedia, Gofile & Bitly ve kendi ekleyeceğin özel alan adları. |
-| 🧩 **Tek Bağımsız Uygulama & Hizmet** | `LuxDPI-Setup.exe` ile kurulur, `LuxDPI` Windows Hizmeti (`services.msc`) olarak arka planda sessizce çalışır. Sürücü veya harici runtime gerektirmez. |
-| 🔒 **VPN Değildir** | Trafik uzak bir sunucuya yönlendirilmez; doğrudan hedef sunucuya bağlanılır. Hız düşmez, ping artmaz. |
-| 🎯 **Seçici Yönlendirme** | Yalnızca aktif ettiğin servislerin alan adları `127.0.0.1` yerel proxy üzerinden geçer; kalan tüm internet trafiği normal rotasından devam eder. |
-| 🛡️ **Uygulamalara Müdahale Etmez** | DLL enjekte etmez, Discord veya Roblox dosyalarını değiştirmez. İstemci güncellemeleri sorun çıkarmaz. |
-| 🌐 **Her Operatöre Uyum (Otomatik Mod)** | Türk Telekom, Superonline, Vodafone ve TurkNet profilleriyle uyumludur. 6 farklı atlatma yöntemini sırayla dener, hattında çalışan en hızlı yöntemi öğrenip kaydeder. |
-| 📊 **Canlı Monitör & Rich Presence** | Anlık aktif oturum, trafik hızı (KB/sn), ping (ms), canlı yöntem hız testi, tema seçimi (Solem Magenta / Siber Mavi / Zümrüt Yeşil) ve Discord Rich Presence desteği. |
-
----
-
-## 🚀 Kurulum
-
-> [!CAUTION]
-> **Çakışan DPI araçlarını kurulumdan önce kaldır!**
-> GoodbyeDPI, zapret, DPIscord, SpoofDPI, ByeDPI, GreenTunnel ve PowerTunnel gibi araçlar LuxDPI ile **aynı anda çalışamaz**. Ayrıca Discord için aktif bir **VPN** veya **proxy** varsa kapat.
->
-> - **GoodbyeDPI:** klasöründeki `service_remove.cmd` dosyasını yönetici olarak çalıştır, ardından klasörü sil.
-> - **zapret:** `service.bat` → *Remove Services* seç, ardından klasörü sil.
-> - **Otomatik Algılama:** Unutsan bile LuxDPI çakışan hizmetleri ve eski `hosts` satırlarını otomatik tespit eder; tek tıkla durdurup temizler.
-
-### ⚡ Hızlı Kurulum (SmartScreen Uyarısı Olmadan)
-
-Windows Başlat menüsünden **PowerShell** açıp aşağıdaki tek satırı yapıştırarak `LuxDPI-Setup.exe` kurulumunu SmartScreen uyarısı olmadan doğrudan başlatabilirsin:
+### 1. Tek Satır PowerShell Kurulumu *(SmartScreen Uyarısı Olmadan)*
+Windows **PowerShell** penceresini açıp aşağıdaki komutu yapıştırarak `LuxDPI-Setup.exe` kurulumunu doğrudan başlatabilirsiniz:
 
 ```powershell
 iwr "https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe" -OutFile "$env:TEMP\LuxDPI-Setup.exe"; Start-Process "$env:TEMP\LuxDPI-Setup.exe"
 ```
 
-### Adım Adım Kurulum
+### 2. Kurulum Sihirbazı (`LuxDPI-Setup.exe`)
+1. **[LuxDPI-Setup.exe](https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe)** dosyasını indirin ve çalıştırın *(tarayıcı SmartScreen uyarısı verirse **Ek bilgi → Yine de çalıştır** seçin)*.
+2. Açılışta istediğiniz servisleri seçin *(varsayılan olarak **Discord** ve **Discord Rich Presence** aktiftir)*.
+3. **`Kurulumu Başlat`** butonuna basın; sihirbaz `LuxDPI.exe` dosyasını kurar, `LuxDPI` Windows Hizmetini kaydeder ve korumayı otomatik başlatır.
+4. Kurulu sistemde yükleyiciyi yeniden çalıştırdığınızda **Güncelle / Yeniden Yükle**, **Değiştir / Onar** ve **Kaldır** seçenekleriyle **Bakım Modu** açılır.
 
-1. Yukarıdaki PowerShell komutuyla başlat veya **[LuxDPI-Setup.exe](https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe)** dosyasını indirip çalıştır *(tarayıcıdan indirildiğinde Windows SmartScreen çıkarsa **Ek bilgi → Yine de çalıştır** diyebilirsin)*.
-2. Açılış ekranının ardından açmak istediğin servisleri seç (varsayılan olarak **Discord** ve **Discord Rich Presence** seçili gelir).
-3. **`Kurulumu Başlat`** butonuna bas; yükleyici `LuxDPI.exe` dosyasını `Program Files\LuxDPI` altına kopyalar, `LuxDPI` Windows Hizmetini kaydeder ve korumayı otomatik başlatır.
-4. Kurulum tamamlandığında masaüstü kısayolundan veya sistem tepsisinden **Solem LuxDPI** arayüzüne dilediğin zaman ulaşabilirsin (`Ctrl+Shift+L`).
+> [!CAUTION]
+> **Çakışan DPI Araçları:** GoodbyeDPI, zapret, SpoofDPI veya ByeDPI gibi araçlar `WinDivert` sürücüsü kullandığından aynı anda çalıştırılmamalıdır. `LuxDPI-Setup.exe` kurulum sırasında çakışan hizmetleri otomatik tespit edip tek tıkla durdurma seçeneği sunar.
+
+---
+
+## 🖥️ Kontrol Merkezi
 
 <p align="center">
-  <img src="assets/gui.png" alt="Solem LuxDPI v1.6.0 Arayüzü" width="560">
+  <img src="assets/gui.png" alt="Solem LuxDPI v1.6.0 Komuta Merkezi" width="100%" />
 </p>
 
-> [!IMPORTANT]
-> **Kurulum Sonrası Bakım Modu:** Bilgisayarında LuxDPI zaten kuruluysa `LuxDPI-Setup.exe` dosyasını tekrar çalıştırdığında **Güncelle**, **Değiştir / Onar** ve **Kaldır** seçenekleriyle Maintenance Mode açılır.
-
-> [!WARNING]
-> **Antivirüs Uyarısı (Kaspersky vb.):** Kurulum ve servis değişiklikleri sırasında Windows `hosts` dosyası güncellenir. Antivirüsün bu dosyayı koruyorsa işlem sırasında kısa süreliğine duraklatıp sonrasında tekrar açabilirsin.
-
-### Sistem Gereksinimleri
-
-| Bileşen | Gereksinim |
+| Sekme | Modüller ve Yetenekler |
 |---|---|
-| ✅ **İşletim Sistemi** | Windows 10 (1809 ve sonrası) / Windows 11 (Home, Pro, Education). Ek kurulum gerekmez. |
-| ✅ **Yetki** | Yönetici izni (yalnızca kurulum, `hosts` güncellemesi, hizmet kaydı ve kaldırma sırasında). |
-| ❌ **Desteklenmeyenler** | Windows 7 / 8 / 8.1 desteklenmez. |
-| ⚠️ **Port Gereksinimi** | `443` portu boş olmalıdır (XAMPP/Apache, IIS, VMware gibi port kullanan yazılımlar varsa kapatılmalıdır). |
+| **Ana Ekran** | Hero Güç Çekirdeği, **4 Canlı KPI** (`Aktif Servis`, `Anlık Ping`, `Anlık Hız`, `Toplam Veri`), 3 sütunlu Bento ızgarası, Hızlı Operatör Profilleri (`Türk Telekom`, `Superonline`, `TurkNet`, `Vodafone`) ve canlı bağlantı akışı. |
+| **Hizmetler** | 9 hazır servis anahtarı, hazır paket kısayolları (`Oyuncu Paketi`, `Tümü`), **Özel Alan Adları** düzenleyicisi ve `.txt` içe/dışa aktarım. |
+| **Ayarlar** | **Ağ & DNS** (Cloudflare `1.0.0.1 / 1.1.1.2 / 1.1.1.3`, Şifreli DoH, 6 manuel strateji), **Hız & Teşhis** (canlı yöntem ms ölçümü, sistem teşhisi), **Tercihler & RPC** (3 canlı tema: *Solem Magenta / Siber Mavi / Zümrüt Yeşil*, TR/EN, Oyun Modu, Uygulama İzleyici, otomatik **Discord Rich Presence** ve `.lux` profil yedekleme). |
+| **Kayıtlar** | Gerçek zamanlı bağlantı günlüğü, alan adı/hata filtreleme, panoya kopyalama ve destek logu dışa aktarma. |
 
 ---
 
-## 🖱️ Arayüz ve Özellikler
+## 🧩 Servis Matrisi
 
-Solem LuxDPI, 4 ana sekmeden oluşan modern bir kontrol paneline sahiptir:
-
-| Sekme / Araç | İşlev |
-|---|---|
-| **Genel Bakış** | Tek tıkla `Uygula` / `Durdur`, Hızlı Erişim anahtarları (`Discord`, `Roblox`, `Kick`, `Wattpad`), aktif yöntem, DNS durumu ve canlı trafik grafiği (oturum sayısı, KB/sn, ms). |
-| **Servisler** | Tüm 9 hazır servisi (`Discord`, `Roblox`, `Wattpad`, `Pastebin & Imgur`, `Kick`, `Reddit`, `Ekşi Sözlük`, `Wikipedia`, `Gofile & Bitly`) açıp kapatma ve **Özel Siteler** yöneticisi. |
-| **Ağ & DNS** | 6 atlatma yönteminden manuel seçim, operatör profilleri, Cloudflare DNS (`1.0.0.1 · 1.1.1.1`) / DHCP geçişi, **Canlı Yöntem Hız Testi**, tema renkleri, sistem teşhisi, profil yedekleme/yükleme, Oyun Modu, Uygulama İzleyici ve **Discord Rich Presence**. |
-| **Kayıtlar** | Gerçek zamanlı bağlantı akışı, kullanılan yöntem etiketleri (`[oob]`, `[tlsrec]` vb.) ve hata/çakışma kayıtları. |
-| **Alt Araçlar** | `Onar` (hosts ve hizmeti sıfırdan onarır), `Kaldır` (tüm izleri temizler), `Güncelleme Denetle` (yeni sürümleri kontrol eder). |
+| Servis | Kapsam | Açıklama |
+|---|---|---|
+| **Discord** | 26 alan adı | Masaüstü istemcisi, web (`discord.com`), medya ve CDN uç noktaları |
+| **Roblox** | 62 alan adı | Giriş, web, API, varlık dağıtımı ve `gamejoin` uç noktaları |
+| **Kick** | 5 alan adı | Canlı yayın akışları ve sohbet bağlantıları |
+| **Wattpad** | 7 alan adı | Hikaye akışı ve medya sunucuları |
+| **Pastebin & Imgur** | 6 alan adı | Kod/metin paylaşımı ve görsel barındırma |
+| **Reddit** | 8 alan adı | Topluluk akışı, medya ve API uç noktaları |
+| **Ekşi Sözlük** | 4 alan adı | Web ve görsel sunucuları |
+| **Wikipedia** | 4 alan adı | Ansiklopedi ve medya kaynakları |
+| **Gofile & Bitly** | 9 alan adı | Dosya indirme ve kısa bağlantı çözümleme |
+| **Özel Siteler** | Sınırsız | Kullanıcının eklediği özel alan adları ve hazır paketler |
 
 ---
 
-## 🔍 Nasıl Çalışıyor?
+## ⚙️ Mimari ve Motor
 
 <p align="center">
-  <img src="assets/flow.svg" alt="LuxDPI Çalışma Şeması" width="100%">
+  <img src="assets/flow.svg" alt="Solem LuxDPI v1.6.0 Trafik Mimarisi" width="100%" />
 </p>
 
-Türkiye'deki erişim engelleri ağırlıklı olarak **DPI / SNI** incelemesine dayanır. HTTPS bağlantısı kurulurken hedef alan adı (SNI) ilk pakette düz metin olarak gönderilir; operatör DPI cihazı engelli bir alan adı gördüğünde bağlantıyı keser. Discord gibi servislerde buna ek olarak DNS engeli de uygulanır; bu nedenle tek başına DNS değiştirmek yeterli değildir.
+**Solem LuxDPI**, tüm sistem trafiğini tünellemek veya çekirdek sürücüsü yüklemek yerine yalnızca seçilen servislerin ilk TLS `ClientHello` paketini yerel `127.0.0.1:443` proxy'sinde böler. Gerçek IP adresleri **Cloudflare (1.1.1.1)**, **Google (8.8.8.8)** ve **AdGuard** şifreli DoH sunucularından çözülür.
 
-**LuxDPI süreci 5 adımda yönetir:**
-
-1. **`hosts` Yönlendirmesi:** Seçilen servislerin alan adları yerel makineye (`127.0.0.1`) yönlendirilir.
-2. **Şifreli DNS (DoH):** Yerel **LuxDPI** proxy bağlantıyı karşılar ve gerçek IP adresini Cloudflare (`1.1.1.1`), Google (`8.8.8.8`) ve AdGuard'ın şifreli DoH sunucuları üzerinden çözer.
-3. **TLS ClientHello Parçalama:** İlk TLS paketi alan adının ortasından bölünerek gönderilir; DPI cihazı alan adını bütün olarak okuyamadığı için bağlantıyı kesemez.
-4. **Otomatik Yöntem Öğrenimi:** Operatörlerin DPI cihazları farklı davranabildiği için bir yöntem yanıt almazsa proxy sonraki yönteme geçer, çalışan en hızlı stratejiyi kaydeder ve sonraki açılışlarda doğrudan onu kullanır.
-5. **Kesinti & Ağ Değişikliği Koruması:** İnternet kopmasında yöntemi boşa değiştirmez; ağ değiştiğinde (Wi-Fi / Ethernet geçişi) en hızlı yöntemi yeniden doğrular.
-
-### Desteklenen 6 Atlatma Yöntemi
-
-| Yöntem | Teknik Davranış | Hız / Kullanım |
+| Strateji | Çalışma Prensibi | Öncelik |
 |---|---|---|
-| `oob` | Alan adının 1. baytından sonra 1 baytlık TCP **OOB (acil veri)** gönderir; sunucu yok sayar, DPI akışı yanlış birleştirir. | En hızlı, birincil |
-| `oob2` | OOB baytını paketin en başında uygular. | En hızlı |
-| `tlsrec` | ClientHello paketini alan adının 1. harfinden **iki ayrı TLS kaydına** böler. | Hızlı |
-| `recfrag` | `tlsrec` ile birlikte alan adı bölümünü **1 baytlık TCP paketleriyle** iletir. | Orta |
-| `multi` | Alan adını **3'er baytlık çoklu TLS kayıtlarına** böler. | Orta |
-| `frag` | Paket başlangıcını **1 baytlık TCP parçalarına** ayırarak gönderir. | Yavaş, son çare |
+| `oob` | Alan adının 1. baytından sonra 1 bayt TCP OOB acil verisi ekler | Birincil / En hızlı |
+| `oob2` | OOB baytını paket başlangıcında uygular | Yüksek hız |
+| `tlsrec` | ClientHello paketini iki ayrı TLS kaydına böler | Hızlı |
+| `recfrag` | TLS kaydı bölme + 1 baytlık TCP parçalaması uygular | Dengeli |
+| `multi` | SNI alan adını 3'er baytlık çoklu TLS kayıtlarına ayırır | Uyum odaklı |
+| `frag` | Paket başını 1 baytlık TCP dilimleriyle iletir | Son çare |
 
-Şifreli trafik **çözülmez veya değiştirilmez**; proxy yalnızca ilk paketi böler, kalan veriyi olduğu gibi aktarır. Bu nedenle sisteme kök sertifika kurulmaz.
-
-> [!NOTE]
-> **Roblox oyun sunucuları** oyun içi bağlantıda UDP kullanır ve doğrudan IP üzerinden haberleşir. LuxDPI; Roblox'un giriş, web sitesi, API ve oyuna katılım (`gamejoin`) bağlantılarını açar.
-
-📖 **Detaylı teknik inceleme:** [NASIL-CALISIR.md](NASIL-CALISIR.md)
-
-<details>
-<summary><b>Dosyalar ve Sisteme Yapılan Değişiklikler</b></summary>
-
-| Bileşen | Görev |
-|---|---|
-| `LuxDPI.exe` | Arayüz, sistem tepsisi, `LuxDPI` Windows Hizmeti (`--service`) ve yerel DPI proxy motoru. |
-| `LuxDPI-Setup.exe` | Kurulum, güncelleme, onarım ve kaldırma sihirbazı. |
-
-**Sistem Değişiklikleri:**
-
-- `C:\Windows\System32\drivers\etc\hosts` dosyasına `# >>> LuxDPI` bloğu eklenir; ilk değişiklikten önce `hosts.luxdpi.bak` yedeği alınır.
-- Kurulum dizininde `luxdpi.log`, `luxdpi-strategy.txt`, `luxdpi-dns.txt` ve `luxdpi-stats.txt` tutulur.
-- `LuxDPI` adlı Windows Hizmeti (`services.msc`) otomatik başlatma ile kaydedilir.
-- `Kaldır` işlemi tüm `hosts` kayıtlarını, hizmeti ve ayarları eksiksiz geri alır.
-
-**Yönlendirilen Ana Alan Adları:**
-
-- **Discord:** `discord.com`, `discord.gg`, `discordapp.com`, `discordapp.net`, `discord.media`, `discordcdn.com` ve alt alan adları (26 adres).
-- **Roblox:** `roblox.com`, `www.roblox.com`, `apis.roblox.com`, `auth.roblox.com`, `gamejoin.roblox.com`, `assetdelivery.roblox.com` ve API adresleri (62 adres; `rbxcdn.com` engelli olmadığı için hariç tutulur).
-- **Diğer Servisler:** Wattpad, Pastebin & Imgur, Kick, Reddit, Ekşi Sözlük, Wikipedia, Gofile & Bitly alan adları (`src/Services.cs`).
-
-</details>
+📖 **Teknik ayrıntılar:** [NASIL-CALISIR.md](NASIL-CALISIR.md) · **Sürüm geçmişi:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
-<a id="performans"></a>
-## ⚡ Performans: Bilgisayarı Yormaz
+## ⚡ Performans ve Doğrulama
 
-LuxDPI arka planda sürekli çalışır ancak sistem kaynaklarını neredeyse hiç tüketmez:
-
-| Durum | CPU Kullanımı | Bellek |
+| Ölçüm Senaryosu | CPU | Bellek |
 |---|---|---|
-| 💤 Boşta | **%0** | ~7 MB |
-| 💬 1 saat normal Discord kullanımı | toplam **2,7 saniye** (ortalama %0,0025) | ~7 MB |
-| 📥 102 MB dosya indirme, tam hız | işlemcinin **%0,28**'i | ~85 MB |
-| 🔀 100 eşzamanlı bağlantı | 0,5 saniye, hepsi başarılı | ~85 MB |
+| Boşta bekleme | **%0** | ~7 MB |
+| 1 saat aktif Discord kullanımı | toplam **2,7 sn** (%0,0025) | ~7 MB |
+| 102 MB tam hız dosya indirme | **%0,28** | ~85 MB |
+| 100 eşzamanlı bağlantı | **0,5 sn** | ~85 MB |
 
-- **Hız kaybı yok:** Aynı 102 MB'lık dosya doğrudan bağlantıda 8,0 MB/sn, LuxDPI üzerinden 9,7 MB/sn hızla indirilmiştir; sınır tamamen internet hattındır.
-- **Ping artmaz:** Proxy yerel bilgisayarda çalışır; trafik VPN gibi başka ülkelere yönlendirilmez.
-- **Oyunlara dokunmaz:** Roblox oyun içi UDP trafiği ve Discord sesli/görüntülü sohbet paketleri proxy üzerinden geçmez.
-
----
-
-<a id="guvenlik"></a>
-## 🛡️ Güvenlik ve Doğrulama
-
-LuxDPI yalnızca seçilen servislerin ilk TLS paketini böler; sistemden veri toplamaz, uzaktan dosya indirip çalıştırmaz. Yaptığı tek dış DNS sorgusu Cloudflare (`1.1.1.1`), Google (`8.8.8.8`) ve AdGuard DoH sunucularına gerçek IP adresini öğrenmek içindir.
-
-**Dosya bütünlüğünü doğrulamak için:**
-
+**SHA256 Bütünlük Kontrolü:**
 ```powershell
 Get-FileHash .\LuxDPI-Setup.exe -Algorithm SHA256
 ```
 
-Her sürümün SHA256 özetleri ve VirusTotal bağlantıları [Releases](https://github.com/LuxRest/LuxDPI-Releases/releases) sayfasında paylaşılır.
-
-> [!NOTE]
-> LuxDPI'yi **yalnızca resmi [GitHub Releases](https://github.com/LuxRest/LuxDPI-Releases/releases) sayfasından** indir. Farklı sitelerde paylaşılan kopyalar değiştirilmiş olabilir.
-
 ---
 
-## 🛠️ Sorun Giderme
+## 🛠️ SSS ve Çözümler
 
 <details>
-<summary><b>Discord "Checking for updates…" ekranında kalıyor</b></summary>
+<summary><b>Sistem Gereksinimleri Nelerdir?</b></summary>
 
-1. Genel Bakış ekranında çakışan DPI aracı uyarısı olup olmadığını kontrol et; varsa durdur ve `Onar` butonuna bas.
-2. **Kayıtlar** sekmesinde `discord.com -> ... [oob]` gibi satırlar görünüyor mu bak. Görünmüyorsa korumayı başlat.
-3. Kayıtlarda `tum yontemler denendi` yazıyorsa operatörünün adıyla birlikte bir [Issue](https://github.com/LuxRest/LuxDPI-Releases/issues) aç.
+- **İşletim Sistemi:** Windows 10 (1809+) veya Windows 11. Ek runtime gerekmez.
+- **Yetki:** Kurulum, `hosts` güncellemesi ve `LuxDPI` Windows Hizmeti kaydı için yönetici izni.
+- **Port:** Yerel `443` portu başka bir uygulama (IIS, XAMPP, VMware vb.) tarafından kullanılmamalıdır.
 </details>
 
 <details>
-<summary><b>"Çakışan DPI Aracı Çalışıyor" uyarısı çıkıyor</b></summary>
+<summary><b>Tarayıcıda "Güvenli DNS (DoH)" açıkken siteler açılmıyorsa</b></summary>
 
-GoodbyeDPI, zapret veya WinDivert sürücüsü aktif durumda. Uyarı kartındaki `Durdur & Kapat` butonunu kullan veya eski aracı tamamen kaldır (`service_remove.cmd` / `service.bat`).
+Chrome, Edge veya Firefox içinde **Güvenli DNS** ayarı etkinse tarayıcı Windows `hosts` dosyasını atlayabilir. Tarayıcı ayarlarından Güvenli DNS'i kapatıp sayfayı yenileyin.
 </details>
 
 <details>
-<summary><b>Roblox açılmıyor veya oyuna girmiyor</b></summary>
+<summary><b>Oyunlarda ping artar mı veya ban riski var mı?</b></summary>
 
-1. **Servisler** sekmesinde `Roblox` seçeneğinin açık olduğundan emin ol ve `Uygula`ya bas.
-2. Roblox istemcisini Görev Yöneticisi'nden tamamen kapatıp yeniden başlat.
-3. **Kayıtlar** sekmesinde `cozulemedi` veya `hata` veren bir adres görürsen [Issue](https://github.com/LuxRest/LuxDPI-Releases/issues) açarak bildir.
+Hayır. LuxDPI VPN değildir; oyun dosyalarına veya belleğine dokunmaz ve oyun içi UDP trafiğini yerel proxy'den geçirmez.
 </details>
 
 <details>
-<summary><b>"443 portunu başka bir program kullanıyor" hatası</b></summary>
+<summary><b>Nasıl tamamen kaldırılır?</b></summary>
 
-Bilgisayarında 443 portunu dinleyen yerel bir servis (IIS, XAMPP, Apache, VMware veya bazı VPN'ler) açıktır. İlgili programı kapatıp LuxDPI'yi yeniden başlat.
+Uygulama içindeki **Kaldır** butonunu veya `LuxDPI-Setup.exe` içindeki **Kaldır** seçeneğini kullanın; tüm `hosts` kayıtları, `LuxDPI` Windows Hizmeti ve uygulama dosyaları eksiksiz temizlenir.
 </details>
-
-<details>
-<summary><b>Tarayıcıdan discord.com veya roblox.com açılmıyor</b></summary>
-
-Tarayıcının **Güvenli DNS (DoH)** ayarı açık olduğunda bazı tarayıcılar Windows `hosts` dosyasını atlayabilir. Tarayıcı ayarlarından Güvenli DNS'i kapatıp sayfayı yenile.
-</details>
-
-<details>
-<summary><b>Kaldırmak istiyorum</b></summary>
-
-Uygulama içindeki `Kaldır` butonunu veya `LuxDPI-Setup.exe` içindeki **Kaldır** seçeneğini kullan. Tüm `hosts` satırları, Windows Hizmeti ve program dosyaları temizlenir.
-</details>
-
----
-
-## ❓ Sık Sorulan Sorular
-
-**Bilgisayarımı yavaşlatır mı?**
-Hayır. Boşta %0 CPU ve ~7 MB RAM kullanır; ölçümler [Performans](#performans) tablosundadır.
-
-**Oyunlarda pingimi artırır mı?**
-Hayır. VPN değildir; seçilen servisler dışındaki hiçbir trafiğe dokunmaz. Roblox oyun içi UDP trafiği doğrudan sunucuya gider.
-
-**Roblox hesabım banlanır mı?**
-LuxDPI oyun dosyalarına veya istemci belleğine müdahale etmez; yalnızca operatörün SNI kesmesini engeller.
-
-**GoodbyeDPI / zapret'ten farkı ne?**
-Onlar WinDivert sürücüsüyle tüm sistemin ağ trafiğini işler. LuxDPI sürücü kurmaz ve yalnızca seçtiğin servislere odaklanır. **İkisini aynı anda kullanma.**
-
-**Her operatörde çalışır mı?**
-6 farklı yöntemi otomatik deneyip hattına uygun olanı seçer. Çalışmayan bir operatörle karşılaşırsan operatör adını belirterek [Issue](https://github.com/LuxRest/LuxDPI-Releases/issues) açabilirsin.
 
 ---
 
@@ -290,4 +166,6 @@ Bu proje eğitim amaçlıdır ve kişisel kullanım içindir. Kullanımından do
 
 ---
 
-© 2026 LuxRest. Tüm hakları saklıdır.
+<p align="center">
+  © 2026 <strong>LuxRest</strong> · <a href="https://mertcangozutok.com">mertcangozutok.com</a> · <a href="https://msourstory.com">msourstory.com</a>
+</p>
