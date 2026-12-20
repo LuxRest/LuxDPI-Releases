@@ -1,9 +1,12 @@
 # Değişiklik Günlüğü
 
+## [1.6.0] - 2026-12-20
+- **Solem Pro Komuta Merkezi:** Üst komut çubuğu, 4 canlı KPI kartı (`Aktif Servis`, `Anlık Ping`, `Anlık Hız`, `Toplam Veri`) ve 3 sütunlu dengeli Bento ızgarası ile tam yenilenmiş arayüz.
+- **Gelişmiş Discord Rich Presence (RPC) Stüdyosu:** Yuvarlatılmış `DarkInput` girişleri, özel üst/alt satır, geçen süre/web butonları kontrolü, donmayan asenkron IPC bağlantısı ve **Canlı Discord Önizleme Kartı**.
+- **Otomatik Güncelleme & Kurulum:** `LuxRest/LuxDPI-Releases` üzerinden `LuxDPI-Setup.exe` ile tam otomatik güncelleme, Solem çoklu çözünürlüklü uygulama simgesi (`app.ico`) ve `ModalBackdrop` karartma katmanı.
+
 ## [1.5.0] - 2026-12-20
-- Sürüm `v1.5.0` olarak güncellendi (`LuxDPI.exe`, `LuxDPI-Setup.exe`, `luxdpi-minver.txt`).
-- `README.md` tüm teknik veriler, performans ölçümleri, 6 atlatma yöntemi tablosu, sorun giderme rehberi, SSS, Katkı ve Sorumluluk Reddi bölümleriyle Solem LuxDPI v1.5.0 yapısına uygun şekilde yeniden tasarlandı.
+- `README.md` ve teknik mimari diyagramı (`assets/flow.svg`) Solem LuxDPI yapısına uygun olarak sıfırdan tasarlandı.
 
 ## [1.4.0] - 2026-12-20
 - **Solem LuxDPI** bağımsız masaüstü uygulaması (`LuxDPI.exe`), `LuxDPI` Windows Hizmeti (`--service`) ve `LuxDPI-Setup.exe` bakım modlu kurulum sihirbazı yayınlandı.
-- 9 hazır servis (Discord, Roblox, Wattpad, Pastebin & Imgur, Kick, Reddit, Ekşi Sözlük, Wikipedia, Gofile & Bitly), Özel Siteler, Canlı Trafik Monitörü, Operatör Profilleri, Discord Rich Presence ve 3 tema desteği eklendi.

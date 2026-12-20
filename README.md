@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/solem-banner.jpg" alt="Solem LuxDPI v1.5.0" width="100%">
+  <img src="assets/solem-banner.jpg" alt="Solem LuxDPI v1.6.0" width="100%">
 </p>
 
 <h1 align="center">Solem LuxDPI</h1>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest"><img src="https://img.shields.io/badge/v1.5.0-Solem%20LuxDPI-EC4899?style=for-the-badge" alt="v1.5.0"></a>
+  <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest"><img src="https://img.shields.io/badge/v1.6.0-Solem%20LuxDPI-EC4899?style=for-the-badge" alt="v1.6.0"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/S%C3%BCr%C3%BCc%C3%BC-Yok-10B981?style=for-the-badge" alt="Sürücü Yok">
   <img src="https://img.shields.io/badge/Windows%20Hizmeti-LuxDPI-9333EA?style=for-the-badge" alt="Windows Hizmeti">
@@ -30,7 +30,7 @@
 
 <p align="center">
   <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%C4%B0ND%C4%B0R-LuxDPI--Setup.exe%20(v1.5.0)-EC4899?style=for-the-badge" alt="İndir" height="42">
+    <img src="https://img.shields.io/badge/%E2%AC%87%20%C4%B0ND%C4%B0R-LuxDPI--Setup.exe%20(v1.6.0)-EC4899?style=for-the-badge" alt="İndir" height="42">
   </a>
 </p>
 
@@ -80,7 +80,7 @@
 4. Kurulum tamamlandığında masaüstü kısayolundan veya sistem tepsisinden **Solem LuxDPI** arayüzüne dilediğin zaman ulaşabilirsin (`Ctrl+Shift+L`).
 
 <p align="center">
-  <img src="assets/gui.png" alt="Solem LuxDPI v1.5.0 Arayüzü" width="560">
+  <img src="assets/gui.png" alt="Solem LuxDPI v1.6.0 Arayüzü" width="560">
 </p>
 
 > [!IMPORTANT]
