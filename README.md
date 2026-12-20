@@ -16,6 +16,19 @@
   </p>
 
   <p>
+    <img src="https://img.shields.io/badge/Discord-%E2%9C%93-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
+    <img src="https://img.shields.io/badge/Roblox-%E2%9C%93-E2231A?style=flat-square&logo=roblox&logoColor=white" alt="Roblox" />
+    <img src="https://img.shields.io/badge/Wattpad-%E2%9C%93-FF500A?style=flat-square&logo=wattpad&logoColor=white" alt="Wattpad" />
+    <img src="https://img.shields.io/badge/Pastebin%20%26%20Imgur-%E2%9C%93-1BB76E?style=flat-square" alt="Pastebin & Imgur" />
+    <img src="https://img.shields.io/badge/Kick-%E2%9C%93-53FC18?style=flat-square&logo=kick&logoColor=black" alt="Kick" />
+    <img src="https://img.shields.io/badge/Reddit-%E2%9C%93-FF4500?style=flat-square&logo=reddit&logoColor=white" alt="Reddit" />
+    <img src="https://img.shields.io/badge/Ek%C5%9Fi%20S%C3%B6zl%C3%BCk-%E2%9C%93-81C14B?style=flat-square" alt="Ekşi Sözlük" />
+    <img src="https://img.shields.io/badge/Wikipedia-%E2%9C%93-334155?style=flat-square&logo=wikipedia&logoColor=white" alt="Wikipedia" />
+    <img src="https://img.shields.io/badge/Gofile%20%26%20Bitly-%E2%9C%93-EC4899?style=flat-square" alt="Gofile & Bitly" />
+    <img src="https://img.shields.io/badge/%C3%96zel%20Siteler-%E2%9C%93-9333EA?style=flat-square" alt="Özel Siteler" />
+  </p>
+
+  <p>
     <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe">
       <img src="https://img.shields.io/badge/⬇%20İNDİR-LuxDPI--Setup.exe%20(v1.6.0)-EC4899?style=for-the-badge" alt="İndir" height="44" />
     </a>
