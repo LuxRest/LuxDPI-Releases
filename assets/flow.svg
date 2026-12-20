@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" role="img" aria-label="Solem LuxDPI v1.5.0 Mimari ve Trafik Akışı">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070913"/>
+      <stop offset="100%" stop-color="#0D1120"/>
+    </linearGradient>
+    <linearGradient id="magentaGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9333EA" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="accentStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#991B1B" stop-opacity="0.08"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="920" height="440" rx="18" fill="url(#bgGrad)"/>
+  <rect width="920" height="440" rx="18" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="919" height="439" rx="18" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Top Header -->
+  <rect x="24" y="20" width="872" height="44" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <circle cx="44" cy="42" r="5" fill="#EC4899"/>
+  <text x="58" y="47" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.4">SOLEM LUXDPI v1.5.0 · TRAFİK MİMARİSİ</text>
+  <rect x="694" y="29" width="188" height="26" rx="13" fill="url(#magentaGlow)" stroke="#EC4899" stroke-opacity="0.45"/>
+  <text x="788" y="46" text-anchor="middle" fill="#F472B6" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5" font-weight="600">Sürücüsüz · VPN Değil</text>
+
+  <!-- Left Column: Blocked Direct Path -->
+  <rect x="24" y="80" width="252" height="296" rx="14" fill="#0B101D" stroke="#331A24" stroke-width="1.2"/>
+  <rect x="40" y="96" width="112" height="22" rx="6" fill="url(#redGrad)" stroke="#EF4444" stroke-opacity="0.45"/>
+  <text x="96" y="111" text-anchor="middle" fill="#FCA5A5" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11" font-weight="700">LUXDPI OLMADAN</text>
+
+  <!-- Step L1 -->
+  <rect x="40" y="132" width="220" height="54" rx="10" fill="#111827" stroke="#1F2937"/>
+  <text x="150" y="155" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="600">Uygulama / Tarayıcı</text>
+  <text x="150" y="173" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="11">SNI: discord.com (düz metin)</text>
+
+  <line x1="150" y1="186" x2="150" y2="206" stroke="#EF4444" stroke-width="1.8"/>
+  <polygon points="150,210 145,202 155,202" fill="#EF4444"/>
+
+  <!-- Step L2 -->
+  <rect x="40" y="212" width="220" height="58" rx="10" fill="url(#redGrad)" stroke="#EF4444" stroke-opacity="0.5"/>
+  <text x="150" y="236" text-anchor="middle" fill="#FECACA" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13.5" font-weight="700">Operatör DPI Filtresi</text>
+  <text x="150" y="255" text-anchor="middle" fill="#FCA5A5" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11">Engelli alan adı tespit edilir</text>
+
+  <line x1="150" y1="270" x2="150" y2="294" stroke="#EF4444" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <polygon points="150,298 145,290 155,290" fill="#EF4444"/>
+
+  <!-- Step L3 -->
+  <rect x="40" y="300" width="220" height="58" rx="10" fill="#180D14" stroke="#7F1D1D"/>
+  <text x="150" y="325" text-anchor="middle" fill="#F87171" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="700">✕ Bağlantı Kesilir</text>
+  <text x="150" y="344" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11">TCP RST / Zaman aşımı</text>
+
+  <!-- Right Panel: Solem LuxDPI 4-Stage Engine -->
+  <rect x="292" y="80" width="604" height="296" rx="14" fill="#0B101D" stroke="#EC4899" stroke-opacity="0.35" stroke-width="1.2"/>
+  <rect x="310" y="96" width="166" height="22" rx="6" fill="url(#magentaGlow)" stroke="#EC4899" stroke-opacity="0.5"/>
+  <text x="393" y="111" text-anchor="middle" fill="#F9A8D4" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11" font-weight="700">SOLEM LUXDPI MOTORU</text>
+  <text x="878" y="111" text-anchor="end" fill="#94A3B8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11">Windows Hizmeti · 127.0.0.1:443</text>
+
+  <!-- Card 01 -->
+  <rect x="310" y="132" width="272" height="104" rx="12" fill="#111827" stroke="#1E293B"/>
+  <rect x="324" y="144" width="28" height="20" rx="5" fill="#EC4899" fill-opacity="0.18" stroke="#EC4899" stroke-opacity="0.5"/>
+  <text x="338" y="158" text-anchor="middle" fill="#F472B6" font-family="Consolas, monospace" font-size="11" font-weight="700">01</text>
+  <text x="360" y="158" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="700">Seçici hosts Yönlendirmesi</text>
+  <text x="324" y="182" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">Yalnızca seçili servislerin alan adları</text>
+  <text x="324" y="199" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">yerel LuxDPI proxy'ye (127.0.0.1) gelir.</text>
+  <text x="324" y="220" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">Discord · Roblox · Kick · Özel Siteler</text>
+
+  <!-- Arrow 01 -> 02 -->
+  <line x1="582" y1="184" x2="602" y2="184" stroke="url(#accentStroke)" stroke-width="2"/>
+  <polygon points="606,184 598,179 598,189" fill="#A855F7"/>
+
+  <!-- Card 02 -->
+  <rect x="608" y="132" width="270" height="104" rx="12" fill="#111827" stroke="#1E293B"/>
+  <rect x="622" y="144" width="28" height="20" rx="5" fill="#A855F7" fill-opacity="0.18" stroke="#A855F7" stroke-opacity="0.5"/>
+  <text x="636" y="158" text-anchor="middle" fill="#C084FC" font-family="Consolas, monospace" font-size="11" font-weight="700">02</text>
+  <text x="658" y="158" fill="#F8FAFC" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="700">Şifreli DNS (DoH) Çözümü</text>
+  <text x="622" y="182" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">Gerçek sunucu IP adresi operatör DNS'ini</text>
+  <text x="622" y="199" fill="#CBD5E1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">atlayarak şifreli DoH ile alınır.</text>
+  <text x="622" y="220" fill="#94A3B8" font-family="Consolas, monospace" font-size="10.5">1.1.1.1 · 8.8.8.8 · AdGuard</text>
+
+  <!-- Vertical connector 02 -> 03 (down-left) or straight down to 04/03 -->
+  <line x1="743" y1="236" x2="743" y2="254" stroke="#A855F7" stroke-width="2"/>
+  <polygon points="743,258 738,250 748,250" fill="#A855F7"/>
+
+  <!-- Card 03 (Bottom Right: Splitting) -->
+  <rect x="608" y="260" width="270" height="100" rx="12" fill="url(#magentaGlow)" stroke="#EC4899" stroke-opacity="0.55"/>
+  <rect x="622" y="272" width="28" height="20" rx="5" fill="#EC4899" fill-opacity="0.25" stroke="#EC4899"/>
+  <text x="636" y="286" text-anchor="middle" fill="#F9A8D4" font-family="Consolas, monospace" font-size="11" font-weight="700">03</text>
+  <text x="658" y="286" fill="#FFFFFF" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="700">TLS / OOB Paket Parçalama</text>
+  <text x="622" y="309" fill="#E2E8F0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">ClientHello ilk baytlardan bölünür;</text>
+  <text x="622" y="326" fill="#E2E8F0" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">operatör DPI alan adını okuyamaz.</text>
+  <text x="622" y="346" fill="#F9A8D4" font-family="Consolas, monospace" font-size="10.5">oob · oob2 · tlsrec · recfrag · multi · frag</text>
+
+  <!-- Arrow 03 -> 04 (Right to Left) -->
+  <line x1="608" y1="310" x2="588" y2="310" stroke="#10B981" stroke-width="2"/>
+  <polygon points="584,310 592,305 592,315" fill="#10B981"/>
+
+  <!-- Card 04 (Bottom Left: Connected) -->
+  <rect x="310" y="260" width="272" height="100" rx="12" fill="url(#greenGrad)" stroke="#10B981" stroke-opacity="0.55"/>
+  <rect x="324" y="272" width="28" height="20" rx="5" fill="#10B981" fill-opacity="0.22" stroke="#10B981"/>
+  <text x="338" y="286" text-anchor="middle" fill="#6EE7B7" font-family="Consolas, monospace" font-size="11" font-weight="700">04</text>
+  <text x="360" y="286" fill="#ECFDF5" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" font-weight="700">✓ Doğrudan Güvenli Bağlantı</text>
+  <text x="324" y="309" fill="#D1FAE5" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">Şifreli trafik çözülmez ve değiştirilmez.</text>
+  <text x="324" y="326" fill="#D1FAE5" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">Otomatik mod hattına en hızlıyı seçer.</text>
+  <text x="324" y="346" fill="#6EE7B7" font-family="Consolas, monospace" font-size="10.5">0 ms ek gecikme · %0 boşta CPU</text>
+
+  <!-- Bottom Footer Bar -->
+  <rect x="24" y="390" width="872" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/>
+  <text x="460" y="410" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="11.5">Diğer tüm internet trafiği, sesli sohbet ve oyun içi UDP paketleri yerel proxy'den geçmeden doğrudan normal yolundan devam eder.</text>
+</svg>
