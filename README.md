@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/solem-banner.jpg" alt="Solem LuxDPI v1.6.0" width="100%" />
+  <img src="assets/solem-banner.jpg" alt="Solem LuxDPI v1.7.0" width="100%" />
 
   <br/><br/>
 
@@ -8,7 +8,7 @@
 
   <p>
     <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest">
-      <img src="https://img.shields.io/badge/Sürüm-v1.6.0-EC4899?style=for-the-badge" alt="Sürüm v1.6.0" />
+      <img src="https://img.shields.io/badge/Sürüm-v1.7.0-EC4899?style=for-the-badge" alt="Sürüm v1.7.0" />
     </a>
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11" />
     <img src="https://img.shields.io/badge/Çekirdek%20Sürücüsü-Gerekmez-10B981?style=for-the-badge" alt="Sürücü Yok" />
@@ -33,7 +33,7 @@
 
   <p>
     <a href="https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-Setup.exe">
-      <img src="https://img.shields.io/badge/⬇%20İNDİR-LuxDPI--Setup.exe%20(v1.6.0)-EC4899?style=for-the-badge" alt="İndir" height="44" />
+      <img src="https://img.shields.io/badge/⬇%20İNDİR-LuxDPI--Setup.exe%20(v1.7.0)-EC4899?style=for-the-badge" alt="İndir" height="44" />
     </a>
     &nbsp;
     <a href="https://mertcangozutok.com/luxdpi">
@@ -76,7 +76,7 @@ iwr "https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-
 ## 🖥️ Kontrol Merkezi
 
 <p align="center">
-  <img src="assets/gui.png" alt="Solem LuxDPI v1.6.0 Komuta Merkezi" width="100%" />
+  <img src="assets/gui.png" alt="Solem LuxDPI v1.7.0 Komuta Merkezi" width="100%" />
 </p>
 
 | Sekme | Modüller ve Yetenekler |
@@ -108,7 +108,7 @@ iwr "https://github.com/LuxRest/LuxDPI-Releases/releases/latest/download/LuxDPI-
 ## ⚙️ Mimari ve Motor
 
 <p align="center">
-  <img src="assets/flow.svg" alt="Solem LuxDPI v1.6.0 Trafik Mimarisi" width="100%" />
+  <img src="assets/flow.svg" alt="Solem LuxDPI v1.7.0 Trafik Mimarisi" width="100%" />
 </p>
 
 **Solem LuxDPI**, tüm sistem trafiğini tünellemek veya çekirdek sürücüsü yüklemek yerine yalnızca seçilen servislerin ilk TLS `ClientHello` paketini yerel `127.0.0.1:443` proxy'sinde böler. Gerçek IP adresleri **Cloudflare (1.1.1.1)**, **Google (8.8.8.8)** ve **AdGuard** şifreli DoH sunucularından çözülür.
