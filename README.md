@@ -13,6 +13,9 @@
     <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 | 11" />
     <img src="https://img.shields.io/badge/Çekirdek%20Sürücüsü-Gerekmez-10B981?style=for-the-badge" alt="Sürücü Yok" />
     <img src="https://img.shields.io/badge/Hizmet-LuxDPI%20Service-9333EA?style=for-the-badge" alt="LuxDPI Service" />
+    <a href="LICENSE">
+      <img src="https://img.shields.io/badge/Lisans-MIT-10B981?style=for-the-badge" alt="MIT Lisansı" />
+    </a>
   </p>
 
   <p>
